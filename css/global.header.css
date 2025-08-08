@@ -9,10 +9,10 @@
     }
 
     .header__logo {
-      font-size: 3.5rem;
-      text-transform: uppercase;
       font-weight: bold;
+      font-size: 3.5rem;
       text-align: center;
+      text-transform: uppercase;
     }
 
     .header__menu {
@@ -20,9 +20,9 @@
       flex-direction: column;
 
       @media (min-width: 600px) {
+        flex: 1;
         flex-direction: row;
         justify-content: space-around;
-        flex: 1;
       }
 
       .menu__item {
@@ -39,21 +39,19 @@
   .header__banner {
     background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)),
       url(../img/baby-yoda.svg);
-    min-height: 500px;
     background-size: cover;
     background-position: center;
+    min-height: 500px;
     display: flex;
     align-items: center;
     justify-content: center;
     flex-direction: column;
-    /* background-attachment: fixed; */
 
     .header__title {
-      font-size: 3.5rem;
-      text-transform: uppercase;
-      font-weight: bold;
-      text-align: center;
-      color: var(--accent-color);
+        color: var(--accent-color);
+        font-weight: bold;
+        font-size: 3.5rem;
+        text-transform: uppercase;
     }
   }
 }
